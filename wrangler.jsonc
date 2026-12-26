@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ezekiel-okebule-retro",
+  "compatibility_date": "2026-12-26",
+
+  // Static assets only: no Worker script, nothing to build.
+  // Attach the custom domain (e.g. retro.ezekielokebule.com) in the
+  // Cloudflare dashboard under the Worker's Settings > Domains & Routes.
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
